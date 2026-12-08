@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — H. Reynolds</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' }
+  </script>
+  <script src="theme.js"></script>
+</head>
+<body class="bg-[#f4f6ff] text-gray-900 dark:bg-black dark:text-[#c8d0f8] min-h-screen flex flex-col transition-colors duration-300">
+
+  <header class="w-full relative">
+    <nav class="max-w-7xl mx-auto px-6 md:px-12 py-8 flex justify-between items-center">
+      <a href="index.html" class="text-base md:text-lg font-medium tracking-tight hover:opacity-75 transition">
+        H. Reynolds
+      </a>
+
+      <div class="flex items-center space-x-4 md:space-x-8 text-sm font-normal">
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="about.html" class="hover:opacity-75 transition">About Us</a>
+          <a href="services.html" class="hover:opacity-75 transition">Services</a>
+          <a href="team.html" class="hover:opacity-75 transition">Team</a>
+          <a href="contact.html" class="font-semibold underline underline-offset-4">Contact</a>
+        </div>
+
+        <button onclick="toggleTheme()" aria-label="Toggle Dark Mode" class="p-2 rounded-full border border-gray-300 dark:border-[#c8d0f8]/30 hover:bg-black/5 dark:hover:bg-white/10 transition">
+          <svg class="w-4 h-4 hidden dark:block text-[#c8d0f8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          <svg class="w-4 h-4 block dark:hidden text-gray-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        </button>
+
+        <button onclick="toggleMobileMenu()" aria-label="Open Menu" class="md:hidden p-2 rounded-lg border border-gray-300 dark:border-[#c8d0f8]/30 hover:bg-black/5 dark:hover:bg-white/10 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 space-y-3 text-sm border-b border-gray-200 dark:border-[#c8d0f8]/20">
+      <a href="about.html" class="block py-2 hover:opacity-75">About Us</a>
+      <a href="services.html" class="block py-2 hover:opacity-75">Services</a>
+      <a href="team.html" class="block py-2 hover:opacity-75">Team</a>
+      <a href="contact.html" class="block py-2 font-semibold">Contact</a>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl w-full mx-auto px-6 md:px-12 pt-10 pb-24">
+    <div class="max-w-4xl">
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-12">
+        Get in Touch
+      </h1>
+
+      <form class="space-y-8">
+        <div class="grid sm:grid-cols-2 gap-8">
+          <div>
+            <label for="first-name" class="block text-sm mb-2">
+              First name *
+            </label>
+            <input 
+              type="text" 
+              id="first-name" 
+              required 
+              class="w-full bg-transparent border-b border-gray-400 dark:border-[#c8d0f8]/50 py-2.5 text-gray-900 dark:text-white focus:outline-none focus:border-black dark:focus:border-[#c8d0f8] transition"
+            >
+          </div>
+
+          <div>
+            <label for="last-name" class="block text-sm mb-2">
+              Last name *
+            </label>
+            <input 
+              type="text" 
+              id="last-name" 
+              required 
+              class="w-full bg-transparent border-b border-gray-400 dark:border-[#c8d0f8]/50 py-2.5 text-gray-900 dark:text-white focus:outline-none focus:border-black dark:focus:border-[#c8d0f8] transition"
+            >
+          </div>
+        </div>
+
+        <div>
+          <label for="phone" class="block text-sm mb-2">
+            Phone *
+          </label>
+          <div class="flex items-center border-b border-gray-400 dark:border-[#c8d0f8]/50 focus-within:border-black dark:focus-within:border-[#c8d0f8] transition">
+            <span class="mr-3 text-base select-none">🌐</span>
+            <input 
+              type="tel" 
+              id="phone" 
+              required 
+              class="w-full bg-transparent py-2.5 text-gray-900 dark:text-white focus:outline-none"
+            >
+          </div>
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm mb-2">
+            Email *
+          </label>
+          <input 
+            type="email" 
+            id="email" 
+            required 
+            class="w-full bg-transparent border-b border-gray-400 dark:border-[#c8d0f8]/50 py-2.5 text-gray-900 dark:text-white focus:outline-none focus:border-black dark:focus:border-[#c8d0f8] transition"
+          >
+        </div>
+
+        <div>
+          <label for="message" class="block text-sm mb-2">
+            Write a message *
+          </label>
+          <textarea 
+            id="message" 
+            rows="4" 
+            required 
+            class="w-full bg-transparent border-b border-gray-400 dark:border-[#c8d0f8]/50 py-2.5 text-gray-900 dark:text-white focus:outline-none focus:border-black dark:focus:border-[#c8d0f8] transition resize-y"
+          ></textarea>
+        </div>
+
+        <div class="pt-4">
+          <button 
+            type="submit" 
+            class="bg-black text-[#c8d0f8] dark:bg-[#c8d0f8] dark:text-black text-sm font-medium px-12 py-3.5 rounded-full hover:opacity-85 transition"
+          >
+            Submit
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+<footer class="bg-blue-100 text-black p-40">
+    
+  <h1 class="text-5xl font-bold tracking-tight mb-6">
+    H. Reynolds
+  </h1>
+
+  <a href="contact.html" class="inline-block bg-black text-[#c2d1ff] border border-black rounded-full px-8 py-3 text-lg hover:bg-transparent hover:text-black transition duration-300">
+    Get in Touch
+  </a>
+    
+   <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-8 text-sm leading-relaxed md:mt-14">
+      
+      <div>
+        <p>123-456-7890</p>
+        <p><a href="mailto:info@mysite.com" class="hover:underline">info@mysite.com</a></p>
+      </div>
+
+      <div>
+        <p>500 Terry Francine St.</p>
+        <p>San Francisco, CA 94158</p>
+      </div>
+
+      <div>
+        <p><a href="#" class="hover:underline">Privacy Policy</a></p>
+        <p><a href="#" class="hover:underline">Accessibility Statement</a></p>
+      </div>
+
+      <div>
+        <p>© 2035 by H. Reynolds. Powered</p>
+        <p>and secured by <a href="#" class="underline">Wix</a></p>
+      </div>
+
+    </div>
+
+  </div>
+        
+  </footer>
+
+
+</body>
+</html>

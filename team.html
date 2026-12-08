@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>H. Reynolds - Our Team</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    }
+  </script>
+</head>
+<body class="bg-[#c2d1ff] text-black dark:bg-black dark:text-[#c2d1ff] transition-colors duration-300">
+
+  <header class="w-full px-6 md:px-16 py-6">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      
+      <a href="index.html" class="text-xl font-bold tracking-tight">
+        H. Reynolds
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="about.html" class="hover:underline">About Us</a>
+        <a href="services.html" class="hover:underline">Services</a>
+        <a href="team.html" class="underline font-semibold">Team</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+        
+        <button onclick="document.documentElement.classList.toggle('dark')" 
+                aria-label="Toggle Dark Mode"
+                class="w-10 h-10 rounded-full border border-black dark:border-[#c2d1ff]/70 flex items-center justify-center hover:bg-black hover:text-[#c2d1ff] dark:hover:bg-[#c2d1ff] dark:hover:text-black transition-colors duration-300 cursor-pointer">
+          
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-3 md:hidden">
+        <button onclick="document.documentElement.classList.toggle('dark')" 
+                aria-label="Toggle Dark Mode"
+                class="w-9 h-9 rounded-full border border-black dark:border-[#c2d1ff]/70 flex items-center justify-center">
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="burger-btn" class="p-2 focus:outline-none" aria-label="Menu">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden flex-col gap-4 pt-5 pb-2 border-t border-black/20 dark:border-gray-800 mt-4 text-base">
+      <a href="about.html" class="hover:underline">About Us</a>
+      <a href="services.html" class="hover:underline">Services</a>
+      <a href="team.html" class="underline font-semibold">Team</a>
+      <a href="contact.html" class="hover:underline">Contact</a>
+    </div>
+  </header>
+
+  <section class="py-12 md:py-20 px-6 md:px-16">
+    <div class="max-w-7xl mx-auto">
+      
+      <div class="pb-12 md:pb-16 border-b border-black/20 dark:border-gray-800">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 tracking-tight">
+          Meet Our Engineers
+        </h1>
+        <p class="max-w-2xl text-sm sm:text-base leading-relaxed opacity-90">
+          Our team of skilled engineers consists of seasoned professionals with diverse backgrounds and a shared passion for excellence. Together, we bring a wealth of knowledge, expertise, and creativity to every project, ensuring innovative solutions and exceptional service
+        </p>
+      </div>
+
+      <div class="py-12 md:py-16 border-b border-black/20 dark:border-gray-800 flex flex-col md:flex-row justify-between items-start gap-8">
+        <div class="max-w-lg">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-3 h-3 rounded-full bg-black dark:bg-[#c2d1ff] inline-block shrink-0"></span>
+            <h2 class="text-lg font-bold">John Doe, Lead Engineer</h2>
+          </div>
+          <p class="text-sm leading-relaxed opacity-90 pl-6">
+            As a seasoned lead engineer, John specializes in sustainable design, project management, and construction excellence. With a track record of successful project delivery and client satisfaction, he is committed to driving positive outcomes for our clients
+          </p>
+        </div>
+        <img src="https://static.wixstatic.com/media/88aac0_cce001519fbb4b97a124ea1fffa56f7b~mv2.jpeg" alt="John Doe" class="w-full sm:w-80 md:w-72 h-72 object-cover rounded-xl shrink-0">
+      </div>
+
+      <div class="py-12 md:py-16 border-b border-black/20 dark:border-gray-800 flex flex-col md:flex-row justify-between items-start gap-8">
+        <div class="max-w-lg">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-3 h-3 rounded-full bg-black dark:bg-[#c2d1ff] inline-block shrink-0"></span>
+            <h2 class="text-lg font-bold">Jane Smith, Structural Engineer</h2>
+          </div>
+          <p class="text-sm leading-relaxed opacity-90 pl-6">
+            Jane is a skilled structural engineer with expertise in sustainable construction, material analysis, and structural integrity. Her analytical mindset and attention to detail enable her to provide valuable insights and recommendations to support sustainable construction decisions
+          </p>
+        </div>
+        <img src="https://static.wixstatic.com/media/88aac0_14f36007d18a49a89bd30f33ec8e9053~mv2.jpeg" alt="Jane Smith" class="w-full sm:w-80 md:w-72 h-72 object-cover rounded-xl shrink-0">
+      </div>
+
+      <div class="pt-12 md:pt-16 flex flex-col md:flex-row justify-between items-start gap-8">
+        <div class="max-w-lg">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-3 h-3 rounded-full bg-black dark:bg-[#c2d1ff] inline-block shrink-0"></span>
+            <h2 class="text-lg font-bold">Alex Wong, Environmental Engineer</h2>
+          </div>
+          <p class="text-sm leading-relaxed opacity-90 pl-6">
+            Alex brings a creative flair and environmental consciousness to infrastructure projects. With a focus on sustainable practices, environmental impact assessments, and eco-friendly solutions, he helps clients achieve sustainable and innovative construction objectives
+          </p>
+        </div>
+        <img src="https://static.wixstatic.com/media/88aac0_a1e68e683160433baabb84e0629216b1~mv2.jpeg" alt="Alex Wong" class="w-full sm:w-80 md:w-72 h-72 object-cover rounded-xl shrink-0">
+      </div>
+
+    </div>
+  </section>
+
+  <footer id="contact" class="border-t border-black/20 dark:border-gray-800 px-6 md:px-16 py-20 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+      
+      <div>
+        <h2 class="text-4xl font-bold tracking-tight mb-6">
+          H. Reynolds
+        </h2>
+        <a href="contact.html" class="inline-block bg-transparent border border-black dark:border-[#c2d1ff] rounded-full px-8 py-3 text-base hover:bg-black hover:text-[#c2d1ff] dark:hover:bg-[#c2d1ff] dark:hover:text-black transition-colors duration-300 ease-in-out">
+          Get in Touch
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-8 text-sm leading-relaxed md:mt-14">
+        <div>
+          <p>123-456-7890</p>
+          <p><a href="mailto:info@mysite.com" class="hover:underline">info@mysite.com</a></p>
+        </div>
+
+        <div>
+          <p>500 Terry Francine St.</p>
+          <p>San Francisco, CA 94158</p>
+        </div>
+
+        <div>
+          <p><a href="#" class="hover:underline">Privacy Policy</a></p>
+          <p><a href="#" class="hover:underline">Accessibility Statement</a></p>
+        </div>
+
+        <div>
+          <p>© 2035 by H. Reynolds. Powered</p>
+          <p>and secured by <a href="#" class="underline">Wix</a></p>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const burgerBtn = document.getElementById('burger-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    burgerBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      mobileMenu.classList.toggle('flex');
+    });
+  </script>
+
+</body>
+</html>
+
+

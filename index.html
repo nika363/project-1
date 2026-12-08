@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>H. Reynolds — Innovative Structural Design Solutions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' }
+  </script>
+  <script src="theme.js"></script>
+</head>
+<body class="bg-[#f4f6ff] text-gray-900 dark:bg-black dark:text-[#c8d0f8] min-h-screen flex flex-col transition-colors duration-300">
+
+  <header class="w-full relative">
+    <nav class="max-w-7xl mx-auto px-6 md:px-12 py-8 flex justify-between items-center">
+      <a href="index.html" class="text-base md:text-lg font-medium tracking-tight hover:opacity-75 transition">
+        H. Reynolds
+      </a>
+
+      <div class="flex items-center space-x-4 md:space-x-8 text-sm font-normal">
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="about.html" class="hover:opacity-75 transition">About Us</a>
+          <a href="services.html" class="hover:opacity-75 transition">Services</a>
+          <a href="team.html" class="hover:opacity-75 transition">Team</a>
+          <a href="contact.html" class="hover:opacity-75 transition">Contact</a>
+        </div>
+
+        <button onclick="toggleTheme()" aria-label="Toggle Dark Mode" class="p-2 rounded-full border border-gray-300 dark:border-[#c8d0f8]/30 hover:bg-black/5 dark:hover:bg-white/10 transition">
+          <svg class="w-4 h-4 hidden dark:block text-[#c8d0f8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          <svg class="w-4 h-4 block dark:hidden text-gray-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        </button>
+
+        <button onclick="toggleMobileMenu()" aria-label="Open Menu" class="md:hidden p-2 rounded-lg border border-gray-300 dark:border-[#c8d0f8]/30 hover:bg-black/5 dark:hover:bg-white/10 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 space-y-3 text-sm border-b border-gray-200 dark:border-[#c8d0f8]/20">
+      <a href="about.html" class="block py-2 hover:opacity-75">About Us</a>
+      <a href="services.html" class="block py-2 hover:opacity-75">Services</a>
+      <a href="team.html" class="block py-2 hover:opacity-75">Team</a>
+      <a href="contact.html" class="block py-2 hover:opacity-75">Contact</a>
+    </div>
+  </header>
+
+  <main class="flex-grow flex flex-col justify-between">
+    <section class="max-w-7xl w-full mx-auto px-6 md:px-12 pt-16 pb-16 md:pt-24 md:pb-20">
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.1] tracking-tight max-w-2xl mb-10">
+        Innovative Structural<br>
+        Design Solutions
+      </h1>
+
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <p class="text-base md:text-lg opacity-90">
+          Expert engineering services for sustainable building practices
+        </p>
+
+        <a href="contact.html" class="inline-block bg-[#c2d1ff] text-black border border-black rounded-full px-8 py-3 text-lg hover:bg-white transition-colors duration-500 ease-in-out">
+           Get in Touch
+        </a>
+      </div>
+    </section>
+
+    <section class="w-full">
+      <img 
+        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80" 
+        alt="Upward perspective of a modern glass skyscraper" 
+        class="w-full h-[380px] sm:h-[480px] md:h-[580px] object-cover block"
+      >
+    </section>
+  </main>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #000000;
+      color: #C2CFFF;
+    }
+  </style>
+</head>
+<body class="bg-black text-[#C2CFFF] antialiased selection:bg-[#C2CFFF] selection:text-black">
+
+  <main class="max-w-7xl mx-auto px-6 md:px-12 py-20 space-y-32">
+
+    <section>
+      <div class="pb-16 border-b border-[#C2CFFF]/40">
+        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-12">
+          Why Choose Us
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+          <div class="md:col-span-4">
+            <h3 class="text-lg font-medium leading-snug">
+              Expert Engineering<br>Solutions
+            </h3>
+          </div>
+          <div class="md:col-span-8 max-w-2xl">
+            <p class="text-sm md:text-base leading-relaxed text-[#C2CFFF]/90">
+              H. Reynolds Engineering Solutions offers expert engineering services to help construction projects thrive and succeed with sustainable and innovative design practices. Our team of skilled engineers provides tailored solutions to enhance project performance, drive sustainable practices, and achieve construction goals
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12">
+        <div class="hidden md:block md:col-span-4"></div>
+        <div class="md:col-span-8 divide-y divide-[#C2CFFF]/40">
+          
+          <div class="py-10 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-6 md:gap-12">
+              <svg class="w-10 h-10 text-[#C2CFFF] shrink-0" viewBox="0 0 40 40" fill="currentColor">
+                <path d="M20 0 C20 15 25 20 40 20 C25 20 20 25 20 40 C20 25 15 20 0 20 C15 20 20 15 20 0 Z" />
+              </svg>
+              <span class="text-xl md:text-2xl font-semibold">Innovation</span>
+            </div>
+            <span class="text-xs md:text-sm text-right text-[#C2CFFF]/90">
+              Tailored Design Solutions
+            </span>
+          </div>
+
+          <div class="py-10 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-6 md:gap-12">
+              <svg class="w-10 h-10 text-[#C2CFFF] shrink-0" viewBox="0 0 40 40" fill="currentColor">
+                <path d="M20 0 C20 15 25 20 40 20 C25 20 20 25 20 40 C20 25 15 20 0 20 C15 20 20 15 20 0 Z" />
+              </svg>
+              <span class="text-xl md:text-2xl font-semibold">Commitment</span>
+            </div>
+            <span class="text-xs md:text-sm text-right text-[#C2CFFF]/90">
+              Environmentally Conscious Practices
+            </span>
+          </div>
+
+          <div class="py-10 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-6 md:gap-12">
+              <svg class="w-10 h-10 text-[#C2CFFF] shrink-0" viewBox="0 0 40 40" fill="currentColor">
+                <path d="M20 0 C20 15 25 20 40 20 C25 20 20 25 20 40 C20 25 15 20 0 20 C15 20 20 15 20 0 Z" />
+              </svg>
+              <span class="text-xl md:text-2xl font-semibold">Development</span>
+            </div>
+            <span class="text-xs md:text-sm text-right text-[#C2CFFF]/90">
+              Project Growth Plans
+            </span>
+          </div>
+
+          <div class="py-10 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-6 md:gap-12">
+              <svg class="w-10 h-10 text-[#C2CFFF] shrink-0" viewBox="0 0 40 40" fill="currentColor">
+                <path d="M20 0 C20 15 25 20 40 20 C25 20 20 25 20 40 C20 25 15 20 0 20 C15 20 20 15 20 0 Z" />
+              </svg>
+              <span class="text-xl md:text-2xl font-semibold">Implementation</span>
+            </div>
+            <span class="text-xs md:text-sm text-right text-[#C2CFFF]/90">
+              Construction Excellence
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="pt-10">
+      <div class="max-w-lg mb-16">
+        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-6">
+          Our Achievements
+        </h2>
+        <p class="text-base md:text-lg font-medium leading-relaxed text-[#C2CFFF]">
+          At H. Reynolds Engineering Solutions, we believe in transparency and excellence. Below you’ll find our latest achievements and project milestones. If you have any questions, please don’t hesitate to contact us today
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12">
+        <div class="hidden md:block md:col-span-5"></div>
+        <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          
+          <div class="bg-[#C2CFFF] text-black rounded-lg p-7 h-72 flex flex-col justify-end">
+            <div class="text-5xl font-bold tracking-tight mb-2">100+</div>
+            <div class="text-sm font-medium">Projects Completed</div>
+          </div>
+
+          <div class="bg-[#C2CFFF] text-black rounded-lg p-7 h-72 flex flex-col justify-end">
+            <div class="text-5xl font-bold tracking-tight mb-2">50+</div>
+            <div class="text-sm font-medium">Satisfied Clients</div>
+          </div>
+
+          <div class="bg-[#C2CFFF] text-black rounded-lg p-7 h-72 flex flex-col justify-end">
+            <div class="text-5xl font-bold tracking-tight mb-2">15</div>
+            <div class="text-sm font-medium">Years of Experience</div>
+          </div>
+
+          <div class="bg-[#C2CFFF] text-black rounded-lg p-7 h-72 flex flex-col justify-end">
+            <div class="text-5xl font-bold tracking-tight mb-2">98%</div>
+            <div class="text-sm font-medium">Project Success Rate</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-blue-100 text-black p-40">
+    
+  <h1 class="text-5xl font-bold tracking-tight mb-6">
+    H. Reynolds
+  </h1>
+
+  <a href="contact.html" class="inline-block bg-black text-[#c2d1ff] border border-black rounded-full px-8 py-3 text-lg hover:bg-transparent hover:text-black transition duration-300">
+    Get in Touch
+  </a>
+    
+   <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-8 text-sm leading-relaxed md:mt-14">
+      
+      <div>
+        <p>123-456-7890</p>
+        <p><a href="mailto:info@mysite.com" class="hover:underline">info@mysite.com</a></p>
+      </div>
+
+      <div>
+        <p>500 Terry Francine St.</p>
+        <p>San Francisco, CA 94158</p>
+      </div>
+
+      <div>
+        <p><a href="#" class="hover:underline">Privacy Policy</a></p>
+        <p><a href="#" class="hover:underline">Accessibility Statement</a></p>
+      </div>
+
+      <div>
+        <p>© 2035 by H. Reynolds. Powered</p>
+        <p>and secured by <a href="#" class="underline">Wix</a></p>
+      </div>
+
+    </div>
+
+  </div>
+        
+  </footer>
+
+</body>
+</html>
+
